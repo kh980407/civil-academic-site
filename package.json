@@ -1,0 +1,12 @@
+{
+  "name": "civil-academic-site",
+  "private": true,
+  "scripts": {
+    "deploy": "node ./node_modules/vercel/dist/index.js --yes",
+    "login": "node ./node_modules/vercel/dist/index.js login",
+    "relogin": "node ./node_modules/vercel/dist/index.js logout && node ./node_modules/vercel/dist/index.js login"
+  },
+  "devDependencies": {
+    "vercel": "^50.23.2"
+  }
+}

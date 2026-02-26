@@ -1,0 +1,30 @@
+GitHub Pages 部署（国内访问可能需 VPN，海外稳定）
+
+第 1 步：在 GitHub 建仓
+1. 打开 https://github.com 登录
+2. 右上角「+」-> New repository
+3. Repository name：civil-academic-site（或任意英文）
+4. 选 Public，不要勾选 Add a README file
+5. 点 Create repository
+
+第 2 步：推送到 GitHub（在 Cursor 终端执行）
+把下面第二行的 YOUR_USERNAME 换成你的 GitHub 用户名，YOUR_REPO 换成仓库名（若同名则填 civil-academic-site）：
+
+cd d:\Cursor\111\civil-academic-site
+git remote add github https://github.com/YOUR_USERNAME/YOUR_REPO.git
+git push -u github master
+
+若 GitHub 提示用 main 分支：先执行 git branch -M main，再执行 git push -u github main。
+
+第 3 步：开启 GitHub Pages
+1. 仓库里点 Settings -> 左侧 Pages
+2. 在 Build and deployment 下，Source 选 Deploy from a branch
+3. Branch 选 master（或 main），Folder 选 / (root)，点 Save
+4. 等一两分钟，访问地址为：https://YOUR_USERNAME.github.io/YOUR_REPO
+
+之后改完网页，在项目目录执行：
+git add .
+git commit -m "update"
+git push github master
+
+再到仓库 Settings -> Pages 会自动重新部署（或无需操作，自动生效）。

@@ -1,0 +1,27 @@
+【重要】Gitee Pages 已下线，仓库里「服务」中不再有 Gitee Pages 选项。代码已成功推到 Gitee，可作备份；国内访问请改用「国内部署说明.txt」里的替代方案（如帽子云、腾讯云静态托管）。
+
+以下为原 Gitee Pages 步骤（仅作参考，当前不可用）：
+
+第 1 步：在 Gitee 建仓
+1. 打开 https://gitee.com 并登录
+2. 右上角「+」-> 新建仓库
+3. 仓库名：civil-academic-site（或任意英文）
+4. 选「公开」，不要勾选「使用 Readme 初始化」
+5. 点「创建」，进入仓库页
+
+第 2 步：推送代码（在 Cursor 终端执行）
+把下面第二行的 YOUR_USERNAME 换成你的 Gitee 用户名，YOUR_REPO 换成仓库名（若仓库名是 civil-academic-site 就填 civil-academic-site）：
+
+cd d:\Cursor\111\civil-academic-site
+git remote add origin https://gitee.com/YOUR_USERNAME/YOUR_REPO.git
+git push -u origin master
+
+若提示输入账号密码，用户名填 Gitee 用户名，密码填 Gitee 的密码或「私人令牌」（在 Gitee 设置里生成）。
+
+第 3 步：开启 Gitee Pages
+1. 在仓库里点「服务」->「Gitee Pages」
+2. 若未开通，按提示开通（免费）
+3. 分支选 master，目录选「根目录」，点「启动」
+4. 等部署完成，访问地址为：https://你的用户名.gitee.io/仓库名
+
+该链接国内可直接打开。

@@ -1,0 +1,14 @@
+因本地 npm run login 在 Windows 下易卡住，可直接用 Token 部署，无需登录命令。
+
+步骤一：获取 Token
+1. 浏览器打开 https://vercel.com/account/tokens（已登录状态下）
+2. 点 "Create" 新建一个 Token，名称随意（如 deploy）
+3. 创建后立刻复制生成的 Token（只显示一次，务必保存）
+
+步骤二：在 Cursor 终端里部署
+1. 进入项目目录：cd civil-academic-site
+2. 执行（把「你的Token」换成刚复制的整串）：
+   $env:VERCEL_TOKEN="你的Token"; npm run deploy
+3. 终端会输出部署进度，最后会给出 https://xxx.vercel.app 的公网链接
+
+以后每次部署都重复步骤二即可；Token 可长期使用，勿泄露给他人。

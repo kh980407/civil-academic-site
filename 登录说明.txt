@@ -1,0 +1,13 @@
+部署报错「The specified token is not valid」时，按下面做一次完整登录：
+
+1. 在终端执行：npm run relogin
+
+2. 终端会输出一行链接，复制该链接到浏览器地址栏打开。
+
+3. 在浏览器里用 GitHub 完成授权，授权后会跳转到 localhost:xxxx 的页面。
+
+4. 重要：不要立刻关掉该页面或浏览器。等终端里出现类似 "Success" 或 "Logged in" 的提示、并且终端可以继续输入时，再关浏览器。
+
+5. 然后执行：npm run deploy
+
+若第 4 步没等终端提示就关了浏览器，token 不会保存，部署仍会报错，需从第 1 步重做。
